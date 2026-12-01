@@ -12,10 +12,10 @@ My research focuses on three directions:
 
 ## Selected Open-Source Projects
 
-- **[ExciView](https://github.com/ruiyiQM/ExciView)** — post-processing and real-space exciton analysis tools for FHI-aims and LibBSE.
+- **[ExciView](https://github.com/ruiyiQM/ExciView)** — post-processing and coherent real-space exciton analysis for FHI-aims and LibBSE ([showcase](https://ruiyiqm.github.io/ExciView/)).
 - **[TDMASH_pack](https://github.com/ruiyiQM/TDMASH_pack)** — frozen reference implementation of energy-scaled RT-TDDFT/MASH ([arXiv:2610.41686](https://arxiv.org/abs/2610.41686)).
 - **[RADIANT](https://github.com/ruiyiQM/RADIANT)** — successor Python library for energy-scaled RT-TDDFT and nonadiabatic trajectory methods (early development).
-- **[LibBSE](https://github.com/ruiyiQM/LibBSE)** — periodic Bethe–Salpeter equation (BSE) solver for FHI-aims, ABACUS, and LibRPA outputs.
+- **[LibBSE](https://github.com/ruiyiQM/LibBSE)** — periodic Bethe–Salpeter equation (BSE) solver for FHI-aims, ABACUS, and LibRPA outputs; ExciView is integrated into upstream [HGAQ/LibBSE](https://github.com/HGAQ/LibBSE) `main` ([LiF example](https://github.com/HGAQ/LibBSE/tree/main/examples/09_libbse_exciview_analysis)).
 - **[ABACUS (FDE-DFT fork)](https://github.com/ruiyiQM/abacus-develop)** — frozen-density embedding development in ABACUS.
 
 ## Community Electronic-Structure Codes
